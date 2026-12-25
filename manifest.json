@@ -1,0 +1,15 @@
+{
+  "name": "주식 매매 타이밍",
+  "short_name": "매매타이밍",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F6F7F9",
+  "theme_color": "#111214",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
